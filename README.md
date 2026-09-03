@@ -156,6 +156,7 @@ A CLI tool that answers one question: **how old are your dependencies?** Queries
 - **CI integration** — `--fail-on` flag to enforce freshness thresholds in pipelines
 - **Scriptable** — JSON output for downstream tooling
 - **Caching** — registry responses cached to avoid rate limits on repeated runs
+- **Downloads** - 2500 + on npm 
 
 Install: `cargo install dep-age` or `npm i -g dep-age`
 
@@ -174,6 +175,7 @@ A **CI/CD pipeline auditor** that catches issues before they hit CI — saving d
 - **Interactive TUI** — browse and fix issues interactively
 - **Watch mode** — re-scans on file changes during development
 - **Pre-commit hook** — built-in hook registration to catch issues before commit
+- **Downloads** - 2000 + on npm
 
 ---
 
