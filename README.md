@@ -17,7 +17,7 @@ Ayyan = {
     "name"      : "Muhammad Ayyan Khan",
     "location"  : "Peshawar, Pakistan",
     "role"      : "Data Analyst & ML Engineer",
-    "education" : "B.S. Data Science (Current)",
+    "education" : "B.S. Data Science",
     "work"      : "Freelance Data Analyst — Remote",
     "building"  : ["Git-Mind (multi-agent code analysis)", "Dep-Age (Rust CLI)"],
     "learning"  : ["Deep Learning", "NLP", "Rust", "Time Series Forecasting"],
